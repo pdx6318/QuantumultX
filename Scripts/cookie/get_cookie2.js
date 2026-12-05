@@ -4,7 +4,7 @@
  * @function 获取应用的cookie或token通用脚本
  * @date 2024-05-02 12:00:00
 获取token
-**/
+*/
 // 获取Cookie/Token通用脚本 - 圈X原生版
 const req_url = $request.url;
 const req_headers = $request.headers;
