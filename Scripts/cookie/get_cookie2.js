@@ -91,4 +91,18 @@ function getCookieORToken() {
       $notify('幸运锚点 token 获取成功✅', '', token);
     }
   }
+
+  // ===== 石油惠客厅 =====
+  if (req_url.includes("points-shandong.sprucesmart.com/points/app/exchange/product/queryProductList")) {
+    console.log('石油惠客厅 开始');
+    let token = "";
+    Object.keys(req_headers).forEach(k => {
+      if (k.toLowerCase() === "authorization") token = req_headers[k];
+    });
+    console.log("获取到token：" + token);
+    if (token) {
+      $prefs.setValueForKey(token, 'pdx_zyhkt_token');
+      $notify('石油惠客厅 token 获取成功✅', '', token);
+    }
+  }
 }
